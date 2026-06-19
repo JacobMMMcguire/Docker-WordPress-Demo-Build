@@ -1,0 +1,13 @@
+# Ignore sensitive environment variables
+.env
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore WordPress user uploads (images/media) to keep backup small
+src/uploads/
+
+# Ignore core WordPress or plugin update backups if they appear
+src/upgrade/
+src/backups/
