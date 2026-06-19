@@ -1,0 +1,1774 @@
+# Translation of Plugins - Polylang - Stable (latest release) in English (Canada)
+# This file is distributed under the same license as the Plugins - Polylang - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2021-07-27 08:45:00+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: GlotPress/4.0.3\n"
+"Language: en_CA\n"
+"Project-Id-Version: Plugins - Polylang - Stable (latest release)\n"
+
+#. translators: 1: Plugin name 2: Current WordPress version 3: Required
+#. WordPress version
+#: src/install/usable.php:83
+msgid "%1$s has deactivated itself because you are using an old version of WordPress. You are using using WordPress %2$s. %1$s requires at least WordPress %3$s."
+msgstr "%1$s has deactivated itself because you are using an old version of WordPress. You are using using WordPress %2$s. %1$s requires at least WordPress %3$s."
+
+#. translators: 1: Plugin name 2: Current PHP version 3: Required PHP version
+#: src/install/usable.php:57
+msgid "%1$s has deactivated itself because you are using an old version of PHP. You are using using PHP %2$s. %1$s requires PHP %3$s."
+msgstr "%1$s has deactivated itself because you are using an old version of PHP. You are using using PHP %2$s. %1$s requires PHP %3$s."
+
+#: src/settings/flags.php:159
+msgid "North Macedonia"
+msgstr "North Macedonia"
+
+#: src/settings/settings-module.php:348
+msgid "To enable this feature, you need Polylang Pro."
+msgstr "To enable this feature, you need Polylang Pro."
+
+#: src/admin/admin-classic-editor.php:378
+msgid "If you attempt to modify them anyway, your changes will not be saved."
+msgstr "If you attempt to modify them anyway, your changes will not be saved."
+
+#: src/admin/admin-classic-editor.php:376
+msgid "Some taxonomies or metadata may be synchronized with existing translations that you are not allowed to modify."
+msgstr "Some taxonomies or metadata may be synchronized with existing translations that you are not allowed to modify."
+
+#. translators: %s is a comma separated list of native language names
+#: src/admin/admin-static-pages.php:154
+msgid "You must translate your static front page in %s."
+msgstr "You must translate your static front page in %s."
+
+#. translators: %1$s is link start tag, %2$s is link end tag.
+#: src/admin/admin-notices.php:268
+msgid "We have noticed that you have been using Polylang for some time. We hope you love it, and we would really appreciate it if you would %1$sgive us a 5 stars rating%2$s."
+msgstr "We have noticed that you have been using Polylang for some time. We hope you love it, and we would really appreciate it if you would %1$sgive us a 5 stars rating%2$s."
+
+#. translators: %1$s is link start tag, %2$s is link end tag.
+#: src/admin/admin-notices.php:243
+msgid "We have noticed that you are using Polylang with WooCommerce. To ensure compatibility, we recommend you use %1$sPolylang for WooCommerce%2$s."
+msgstr "We have noticed that you are using Polylang with WooCommerce. To ensure compatibility, we recommend you use %1$sPolylang for WooCommerce%2$s."
+
+#. translators: %1$s and %2$s are Polylang version numbers
+#: src/install/upgrade.php:93
+msgid "Before upgrading to %2$s, please upgrade to %1$s."
+msgstr "Before upgrading to %2$s, please upgrade to %1$s."
+
+#. Author of the plugin
+#: polylang.php
+msgid "WP SYNTEX"
+msgstr "WP SYNTEX"
+
+#. translators: accessibility text
+#: src/admin/admin-notices.php:224 src/modules/wizard/wizard.php:383
+#: src/modules/wizard/wizard.php:484 src/modules/wizard/wizard.php:675
+#: src/settings/settings.php:318
+msgid "Dismiss this notice."
+msgstr "Dismiss this notice."
+
+#: src/filters.php:360
+msgid "User"
+msgstr "User"
+
+#. translators: %s is a language native name
+#: src/filters.php:351
+msgid "User description - %s"
+msgstr "User description - %s"
+
+#: src/filters.php:327
+msgid "Translated user descriptions"
+msgstr "Translated user descriptions"
+
+#: src/settings/flags.php:234
+msgid "Tibet"
+msgstr "Tibet"
+
+#: src/install/plugin-updater.php:574
+msgid "You do not have permission to install plugin updates"
+msgstr "You do not have permission to install plugin updates"
+
+#: src/install/plugin-updater.php:574
+msgid "Error"
+msgstr "Error"
+
+#: src/modules/share-slug/settings-preview-share-slug.php:38
+msgid "Share slugs"
+msgstr "Share slugs"
+
+#: src/modules/translate-slugs/settings-preview-translate-slugs.php:38
+msgid "Translate slugs"
+msgstr "Translate slugs"
+
+#: src/settings/settings-module.php:350
+msgid "Upgrade now."
+msgstr "Upgrade now."
+
+#. Plugin URI of the plugin
+#. Author URI of the plugin
+#: polylang.php
+msgid "https://polylang.pro"
+msgstr "https://polylang.pro"
+
+#. translators: %1$s is link start tag, %2$s is link end tag.
+#: src/settings/view-about.php:23
+msgid "Support and extra features are available to %1$sPolylang Pro%2$s users."
+msgstr "Support and extra features are available to %1$sPolylang Pro%2$s users."
+
+#. translators: %1$s is link start tag, %2$s is link end tag
+#: src/license.php:328
+msgid "Your license key has reached its activation limit. %1$sView possible upgrades%2$s now."
+msgstr "Your licence key has reached its activation limit. %1$sView possible upgrades%2$s now."
+
+#. translators: %1$s is link start tag, %2$s is link end tag.
+#: src/license.php:303
+msgid "Invalid license. Please %1$svisit your account page%2$s and verify it."
+msgstr "Invalid licence. Please %1$svisit your account page%2$s and verify it."
+
+#. translators: %s is a date
+#: src/license.php:353
+msgid "Your license key expires on %s."
+msgstr "Your licence key expires on %s."
+
+#: src/license.php:340
+msgid "The license key never expires."
+msgstr "The licence key never expires."
+
+#. translators: %s is a product name
+#: src/license.php:322
+msgid "This is not a %s license key."
+msgstr "This is not a %s licence key."
+
+#. translators: %1$s is a product name, %2$s is link start tag, %3$s is link
+#. end tag.
+#: src/license.php:313
+msgid "Your %1$s license key is not active for this URL. Please %2$svisit your account page%3$s to manage your license key URLs."
+msgstr "Your %1$s licence key is not active for this URL. Please %2$svisit your account page%3$s to manage your licence key URLs."
+
+#. translators: %1$s is a date, %2$s is link start tag, %3$s is link end tag.
+#: src/license.php:288
+msgid "Your license key expired on %1$s. Please %2$srenew your license key%3$s."
+msgstr "Your licence key expired on %1$s. Please %2$srenew your licence key%3$s."
+
+#: src/settings/settings-licenses.php:38
+msgid "License keys"
+msgstr "Licence keys"
+
+#: src/settings/settings-licenses.php:39
+msgid "Manage licenses for Polylang Pro and add-ons."
+msgstr "Manage licences for Polylang Pro and add-ons."
+
+#: src/modules/translate-slugs/settings-preview-translate-slugs.php:54
+msgid "Allows to translate custom post types and taxonomies slugs in URLs."
+msgstr "Allows to translate custom post types and taxonomies slugs in URLs."
+
+#: src/modules/share-slug/settings-preview-share-slug.php:54
+msgid "Allows to share the same URL slug across languages for posts and terms."
+msgstr "Allows to share the same URL slug across languages for posts and terms."
+
+#. translators: Post calendar label. %s: Date.
+#: src/widget-calendar.php:292
+msgid "Posts published on %s"
+msgstr "Posts published on %s"
+
+#: src/widget-calendar.php:290
+msgctxt "daily archives date format"
+msgid "F j, Y"
+msgstr "F j, Y"
+
+#. translators: accessibility text
+#: src/settings/table-string.php:362
+msgid "Filter by group"
+msgstr "Filter by group"
+
+#: src/settings/view-tab-lang.php:140
+msgid "Choose a flag for the language."
+msgstr "Choose a flag for the language."
+
+#. translators:  accessibility text, %s is a string potentially in any language
+#: src/settings/table-string.php:105
+msgid "Select %s"
+msgstr "Select %s"
+
+#: src/settings/table-settings.php:149
+msgid "Description"
+msgstr "Description"
+
+#: src/settings/table-settings.php:148
+msgid "Module"
+msgstr "Module"
+
+#: src/settings/settings-module.php:170
+msgid "Save Changes"
+msgstr "Save Changes"
+
+#: src/settings/settings-module.php:169 js/build/block-editor.js:145
+#: js/build/classic-editor.js:79
+msgid "Cancel"
+msgstr "Cancel"
+
+#: src/settings/settings-url.php:39
+msgid "Decide how your URLs will look like."
+msgstr "Decide how your URLs will look like."
+
+#. translators: %s is a native language name.
+#: src/Options/Business/Domains.php:123
+msgid "Please enter a valid URL for %s."
+msgstr "Please enter a valid URL for %s."
+
+#: src/modules/wizard/view-wizard-step-untranslated-contents.php:18
+#: src/settings/settings.php:334
+msgid "There are posts, pages, categories or tags without language."
+msgstr "There are posts, pages, categories or tags without language."
+
+#: src/settings/settings.php:336
+msgid "You can set them all to the default language."
+msgstr "You can set them all to the default language."
+
+#: src/settings/table-languages.php:93 src/settings/table-languages.php:205
+msgid "Edit this language"
+msgstr "Edit this language"
+
+#: src/settings/table-languages.php:114
+msgid "Select as default language"
+msgstr "Select as default language"
+
+#. translators: accessibility text, %s is a native language name
+#: src/settings/table-languages.php:117
+msgid "Choose %s as default language"
+msgstr "Choose %s as default language"
+
+#: src/settings/table-languages.php:211
+msgid "Delete this language and all its associated data"
+msgstr "Delete this language and all its associated data"
+
+#. translators: %s is a URL.
+#: src/Options/Business/Domains.php:154
+msgid "Polylang was unable to access the %s URL. Please check that the URL is valid."
+msgstr "Polylang was unable to access the %s URL. Please check that the URL is valid."
+
+#: src/settings/settings-module.php:165
+msgid "Deactivated"
+msgstr "Deactivated"
+
+#: src/settings/settings-module.php:160
+msgid "Activate this module"
+msgstr "Activate this module"
+
+#: src/settings/flags.php:265
+msgid "Zambia"
+msgstr "Zambia"
+
+#: src/settings/flags.php:266
+msgid "Zimbabwe"
+msgstr "Zimbabwe"
+
+#: src/license.php:337 src/settings/settings-module.php:156
+msgid "Deactivate"
+msgstr "Deactivate"
+
+#: src/settings/settings-cpt.php:59
+msgid "Custom post types and Taxonomies"
+msgstr "Custom post types and Taxonomies"
+
+#: src/settings/settings-module.php:148
+msgid "Configure this module"
+msgstr "Configure this module"
+
+#: src/settings/settings-module.php:154
+msgid "Deactivate this module"
+msgstr "Deactivate this module"
+
+#: src/settings/settings-cpt.php:60
+msgid "Activate languages and translations management for the custom post types and the taxonomies."
+msgstr "Activate languages and translations management for the custom post types and the taxonomies."
+
+#: src/settings/flags.php:262
+msgid "Yemen"
+msgstr "Yemen"
+
+#: src/settings/flags.php:263
+msgid "Mayotte"
+msgstr "Mayotte"
+
+#: src/settings/flags.php:264
+msgid "South Africa"
+msgstr "South Africa"
+
+#: src/settings/flags.php:258
+msgid "Vanuatu"
+msgstr "Vanuatu"
+
+#: src/settings/flags.php:259
+msgid "Wales"
+msgstr "Wales"
+
+#: src/settings/flags.php:260
+msgid "Wallis and Futuna"
+msgstr "Wallis and Futuna"
+
+#: src/settings/flags.php:261
+msgid "Western Samoa"
+msgstr "Western Samoa"
+
+#: src/settings/flags.php:252
+msgid "Saint Vincent and the Grenadines"
+msgstr "Saint Vincent and the Grenadines"
+
+#: src/settings/flags.php:253
+msgid "Venezuela"
+msgstr "Venezuela"
+
+#: src/settings/flags.php:255
+msgid "British Virgin Islands"
+msgstr "British Virgin Islands"
+
+#: src/settings/flags.php:256
+msgid "United States Virgin Islands"
+msgstr "United States Virgin Islands"
+
+#: src/settings/flags.php:257
+msgid "Vietnam"
+msgstr "Vietnam"
+
+#: src/settings/flags.php:254
+msgid "Veneto"
+msgstr "Veneto"
+
+#: src/settings/flags.php:249
+msgid "Uruguay"
+msgstr "Uruguay"
+
+#: src/settings/flags.php:250
+msgid "Uzbekistan"
+msgstr "Uzbekistan"
+
+#: src/settings/flags.php:251
+msgid "Vatican"
+msgstr "Vatican"
+
+#: src/settings/flags.php:246
+msgid "Ukraine"
+msgstr "Ukraine"
+
+#: src/settings/flags.php:247
+msgid "Uganda"
+msgstr "Uganda"
+
+#: src/settings/flags.php:248
+msgid "United States"
+msgstr "United States"
+
+#: src/settings/flags.php:242
+msgid "Trinidad and Tobago"
+msgstr "Trinidad and Tobago"
+
+#: src/settings/flags.php:243
+msgid "Tuvalu"
+msgstr "Tuvalu"
+
+#: src/settings/flags.php:244
+msgid "Taiwan"
+msgstr "Taiwan"
+
+#: src/settings/flags.php:245
+msgid "Tanzania"
+msgstr "Tanzania"
+
+#: src/settings/flags.php:239
+msgid "Tunisia"
+msgstr "Tunisia"
+
+#: src/settings/flags.php:240
+msgid "Tonga"
+msgstr "Tonga"
+
+#: src/settings/flags.php:241
+msgid "Turkey"
+msgstr "Turkey"
+
+#: src/settings/flags.php:235
+msgid "Tajikistan"
+msgstr "Tajikistan"
+
+#: src/settings/flags.php:236
+msgid "Tokelau"
+msgstr "Tokelau"
+
+#: src/settings/flags.php:237
+msgid "Timor-Leste"
+msgstr "Timor-Leste"
+
+#: src/settings/flags.php:238
+msgid "Turkmenistan"
+msgstr "Turkmenistan"
+
+#: src/settings/flags.php:230
+msgid "Chad"
+msgstr "Chad"
+
+#: src/settings/flags.php:231
+msgid "French Southern Territories"
+msgstr "French Southern Territories"
+
+#: src/settings/flags.php:232
+msgid "Togo"
+msgstr "Togo"
+
+#: src/settings/flags.php:233
+msgid "Thailand"
+msgstr "Thailand"
+
+#: src/settings/flags.php:227
+msgid "Syria"
+msgstr "Syria"
+
+#: src/settings/flags.php:229
+msgid "Turks and Caicos Islands"
+msgstr "Turks and Caicos Islands"
+
+#: src/settings/flags.php:228
+msgid "Swaziland"
+msgstr "Eswatini"
+
+#: src/settings/flags.php:223
+msgid "Suriname"
+msgstr "Suriname"
+
+#: src/settings/flags.php:224
+msgid "South Sudan"
+msgstr "South Sudan"
+
+#: src/settings/flags.php:225
+msgid "São Tomé and Príncipe"
+msgstr "São Tomé and Príncipe"
+
+#: src/settings/flags.php:226
+msgid "El Salvador"
+msgstr "El Salvador"
+
+#: src/settings/flags.php:221
+msgid "Senegal"
+msgstr "Senegal"
+
+#: src/settings/flags.php:222
+msgid "Somalia"
+msgstr "Somalia"
+
+#: src/settings/flags.php:216
+msgid "Saint Helena"
+msgstr "Saint Helena"
+
+#: src/settings/flags.php:217
+msgid "Slovenia"
+msgstr "Slovenia"
+
+#: src/settings/flags.php:218
+msgid "Slovakia"
+msgstr "Slovakia"
+
+#: src/settings/flags.php:219
+msgid "Sierra Leone"
+msgstr "Sierra Leone"
+
+#: src/settings/flags.php:220
+msgid "San Marino"
+msgstr "San Marino"
+
+#: src/settings/flags.php:214
+msgid "Sweden"
+msgstr "Sweden"
+
+#: src/settings/flags.php:215
+msgid "Singapore"
+msgstr "Singapore"
+
+#: src/settings/flags.php:210
+msgid "Solomon Islands"
+msgstr "Solomon Islands"
+
+#: src/settings/flags.php:211
+msgid "Seychelles"
+msgstr "Seychelles"
+
+#: src/settings/flags.php:212
+msgid "Scotland"
+msgstr "Scotland"
+
+#: src/settings/flags.php:213
+msgid "Sudan"
+msgstr "Sudan"
+
+#: src/settings/flags.php:207
+msgid "Russia"
+msgstr "Russia"
+
+#: src/settings/flags.php:208
+msgid "Rwanda"
+msgstr "Rwanda"
+
+#: src/settings/flags.php:209
+msgid "Saudi Arabia"
+msgstr "Saudi Arabia"
+
+#: src/settings/flags.php:204
+msgid "Quebec"
+msgstr "Quebec"
+
+#: src/settings/flags.php:205
+msgid "Romania"
+msgstr "Romania"
+
+#: src/settings/flags.php:206
+msgid "Serbia"
+msgstr "Serbia"
+
+#: src/settings/flags.php:201
+msgid "Belau"
+msgstr "Belau"
+
+#: src/settings/flags.php:202
+msgid "Paraguay"
+msgstr "Paraguay"
+
+#: src/settings/flags.php:203
+msgid "Qatar"
+msgstr "Qatar"
+
+#: src/settings/flags.php:199
+msgid "Palestinian Territory"
+msgstr "Palestinian Territory"
+
+#: src/settings/flags.php:200
+msgid "Portugal"
+msgstr "Portugal"
+
+#: src/settings/flags.php:196
+msgid "Saint Pierre and Miquelon"
+msgstr "Saint Pierre and Miquelon"
+
+#: src/settings/flags.php:197
+msgid "Pitcairn"
+msgstr "Pitcairn"
+
+#: src/settings/flags.php:198
+msgid "Puerto Rico"
+msgstr "Puerto Rico"
+
+#: src/settings/flags.php:193
+msgid "Philippines"
+msgstr "Philippines"
+
+#: src/settings/flags.php:194
+msgid "Pakistan"
+msgstr "Pakistan"
+
+#: src/settings/flags.php:195
+msgid "Poland"
+msgstr "Poland"
+
+#: src/settings/flags.php:190
+msgid "Peru"
+msgstr "Peru"
+
+#: src/settings/flags.php:191
+msgid "French Polynesia"
+msgstr "French Polynesia"
+
+#: src/settings/flags.php:192
+msgid "Papua New Guinea"
+msgstr "Papua New Guinea"
+
+#: src/settings/flags.php:186
+msgid "New Zealand"
+msgstr "New Zealand"
+
+#: src/settings/flags.php:188
+msgid "Oman"
+msgstr "Oman"
+
+#: src/settings/flags.php:189
+msgid "Panama"
+msgstr "Panama"
+
+#: src/settings/flags.php:187
+msgid "Occitania"
+msgstr "Occitania"
+
+#: src/settings/flags.php:184
+msgid "Nauru"
+msgstr "Nauru"
+
+#: src/settings/flags.php:185
+msgid "Niue"
+msgstr "Niue"
+
+#: src/settings/flags.php:181
+msgid "Netherlands"
+msgstr "Netherlands"
+
+#: src/settings/flags.php:182
+msgid "Norway"
+msgstr "Norway"
+
+#: src/settings/flags.php:183
+msgid "Nepal"
+msgstr "Nepal"
+
+#: src/settings/flags.php:177
+msgid "Niger"
+msgstr "Niger"
+
+#: src/settings/flags.php:178
+msgid "Norfolk Island"
+msgstr "Norfolk Island"
+
+#: src/settings/flags.php:179
+msgid "Nigeria"
+msgstr "Nigeria"
+
+#: src/settings/flags.php:180
+msgid "Nicaragua"
+msgstr "Nicaragua"
+
+#: src/settings/flags.php:173
+msgid "Malaysia"
+msgstr "Malaysia"
+
+#: src/settings/flags.php:174
+msgid "Mozambique"
+msgstr "Mozambique"
+
+#: src/settings/flags.php:175
+msgid "Namibia"
+msgstr "Namibia"
+
+#: src/settings/flags.php:176
+msgid "New Caledonia"
+msgstr "New Caledonia"
+
+#: src/settings/flags.php:170
+msgid "Maldives"
+msgstr "Maldives"
+
+#: src/settings/flags.php:171
+msgid "Malawi"
+msgstr "Malawi"
+
+#: src/settings/flags.php:172
+msgid "Mexico"
+msgstr "Mexico"
+
+#: src/settings/flags.php:169
+msgid "Mauritius"
+msgstr "Mauritius"
+
+#: src/settings/flags.php:166
+msgid "Mauritania"
+msgstr "Mauritania"
+
+#: src/settings/flags.php:167
+msgid "Montserrat"
+msgstr "Montserrat"
+
+#: src/settings/flags.php:168
+msgid "Malta"
+msgstr "Malta"
+
+#: src/settings/flags.php:164
+msgid "Northern Mariana Islands"
+msgstr "Northern Mariana Islands"
+
+#: src/settings/flags.php:165
+msgid "Martinique"
+msgstr "Martinique"
+
+#: src/settings/flags.php:161
+msgid "Myanmar"
+msgstr "Myanmar"
+
+#: src/settings/flags.php:162
+msgid "Mongolia"
+msgstr "Mongolia"
+
+#: src/settings/flags.php:163
+msgid "Macao"
+msgstr "Macao"
+
+#: src/settings/flags.php:158
+msgid "Marshall Islands"
+msgstr "Marshall Islands"
+
+#: src/settings/flags.php:160
+msgid "Mali"
+msgstr "Mali"
+
+#: src/settings/flags.php:155
+msgid "Moldova"
+msgstr "Moldova"
+
+#: src/settings/flags.php:156
+msgid "Montenegro"
+msgstr "Montenegro"
+
+#: src/settings/flags.php:157
+msgid "Madagascar"
+msgstr "Madagascar"
+
+#: src/settings/flags.php:152
+msgid "Libya"
+msgstr "Libya"
+
+#: src/settings/flags.php:153
+msgid "Morocco"
+msgstr "Morocco"
+
+#: src/settings/flags.php:154
+msgid "Monaco"
+msgstr "Monaco"
+
+#: src/settings/flags.php:150
+msgid "Luxembourg"
+msgstr "Luxembourg"
+
+#: src/settings/flags.php:151
+msgid "Latvia"
+msgstr "Latvia"
+
+#: src/settings/flags.php:147
+msgid "Liberia"
+msgstr "Liberia"
+
+#: src/settings/flags.php:148
+msgid "Lesotho"
+msgstr "Lesotho"
+
+#: src/settings/flags.php:149
+msgid "Lithuania"
+msgstr "Lithuania"
+
+#: src/settings/flags.php:144
+msgid "Saint Lucia"
+msgstr "Saint Lucia"
+
+#: src/settings/flags.php:145
+msgid "Liechtenstein"
+msgstr "Liechtenstein"
+
+#: src/settings/flags.php:146
+msgid "Sri Lanka"
+msgstr "Sri Lanka"
+
+#: src/settings/flags.php:141
+msgid "Kazakhstan"
+msgstr "Kazakhstan"
+
+#: src/settings/flags.php:142
+msgid "Laos"
+msgstr "Laos"
+
+#: src/settings/flags.php:143
+msgid "Lebanon"
+msgstr "Lebanon"
+
+#: src/settings/flags.php:139
+msgid "Kuwait"
+msgstr "Kuwait"
+
+#: src/settings/flags.php:140
+msgid "Cayman Islands"
+msgstr "Cayman Islands"
+
+#: src/settings/flags.php:138
+msgid "Kurdistan"
+msgstr "Kurdistan"
+
+#: src/settings/flags.php:135
+msgid "Saint Kitts and Nevis"
+msgstr "Saint Kitts and Nevis"
+
+#: src/settings/flags.php:136
+msgid "North Korea"
+msgstr "North Korea"
+
+#: src/settings/flags.php:137
+msgid "South Korea"
+msgstr "South Korea"
+
+#: src/settings/flags.php:132
+msgid "Cambodia"
+msgstr "Cambodia"
+
+#: src/settings/flags.php:133
+msgid "Kiribati"
+msgstr "Kiribati"
+
+#: src/settings/flags.php:134
+msgid "Comoros"
+msgstr "Comoros"
+
+#: src/settings/flags.php:128
+msgid "Jordan"
+msgstr "Jordan"
+
+#: src/settings/flags.php:129
+msgid "Japan"
+msgstr "Japan"
+
+#: src/settings/flags.php:130
+msgid "Kenya"
+msgstr "Kenya"
+
+#: src/settings/flags.php:131
+msgid "Kyrgyzstan"
+msgstr "Kyrgyzstan"
+
+#: src/settings/flags.php:127
+msgid "Jamaica"
+msgstr "Jamaica"
+
+#: src/settings/flags.php:123
+msgid "Iraq"
+msgstr "Iraq"
+
+#: src/settings/flags.php:124
+msgid "Iran"
+msgstr "Iran"
+
+#: src/settings/flags.php:125
+msgid "Iceland"
+msgstr "Iceland"
+
+#: src/settings/flags.php:126
+msgid "Italy"
+msgstr "Italy"
+
+#: src/settings/flags.php:120
+msgid "Israel"
+msgstr "Israel"
+
+#: src/settings/flags.php:121
+msgid "India"
+msgstr "India"
+
+#: src/settings/flags.php:122
+msgid "British Indian Ocean Territory"
+msgstr "British Indian Ocean Territory"
+
+#: src/settings/flags.php:116
+msgid "Haiti"
+msgstr "Haiti"
+
+#: src/settings/flags.php:117
+msgid "Hungary"
+msgstr "Hungary"
+
+#: src/settings/flags.php:118
+msgid "Indonesia"
+msgstr "Indonesia"
+
+#: src/settings/flags.php:119
+msgid "Republic of Ireland"
+msgstr "Republic of Ireland"
+
+#: src/settings/flags.php:113
+msgid "Heard Island and McDonald Islands"
+msgstr "Heard Island and McDonald Islands"
+
+#: src/settings/flags.php:114
+msgid "Honduras"
+msgstr "Honduras"
+
+#: src/settings/flags.php:115
+msgid "Croatia"
+msgstr "Croatia"
+
+#: src/settings/flags.php:112
+msgid "Hong Kong"
+msgstr "Hong Kong"
+
+#: src/settings/flags.php:110
+msgid "Guinea-Bissau"
+msgstr "Guinea-Bissau"
+
+#: src/settings/flags.php:111
+msgid "Guyana"
+msgstr "Guyana"
+
+#: src/settings/flags.php:109
+msgid "Guam"
+msgstr "Guam"
+
+#: src/settings/flags.php:107
+msgid "South Georgia and the South Sandwich Islands"
+msgstr "South Georgia and the South Sandwich Islands"
+
+#: src/settings/flags.php:108
+msgid "Guatemala"
+msgstr "Guatemala"
+
+#: src/settings/flags.php:105
+msgid "Equatorial Guinea"
+msgstr "Equatorial Guinea"
+
+#: src/settings/flags.php:106
+msgid "Greece"
+msgstr "Greece"
+
+#: src/settings/flags.php:102
+msgid "Gambia"
+msgstr "Gambia"
+
+#: src/settings/flags.php:103
+msgid "Guinea"
+msgstr "Guinea"
+
+#: src/settings/flags.php:104
+msgid "Guadeloupe"
+msgstr "Guadeloupe"
+
+#: src/settings/flags.php:100
+msgid "Gibraltar"
+msgstr "Gibraltar"
+
+#: src/settings/flags.php:101
+msgid "Greenland"
+msgstr "Greenland"
+
+#: src/settings/flags.php:98
+msgid "Georgia"
+msgstr "Georgia"
+
+#: src/settings/flags.php:99
+msgid "Ghana"
+msgstr "Ghana"
+
+#: src/settings/flags.php:96
+msgid "United Kingdom"
+msgstr "United Kingdom"
+
+#: src/settings/flags.php:97
+msgid "Grenada"
+msgstr "Grenada"
+
+#: src/settings/flags.php:95
+msgid "Galicia"
+msgstr "Galicia"
+
+#: src/settings/flags.php:92
+msgid "Faroe Islands"
+msgstr "Faroe Islands"
+
+#: src/settings/flags.php:93
+msgid "France"
+msgstr "France"
+
+#: src/settings/flags.php:94
+msgid "Gabon"
+msgstr "Gabon"
+
+#: src/settings/flags.php:90
+msgid "Falkland Islands"
+msgstr "Falkland Islands"
+
+#: src/settings/flags.php:91
+msgid "Micronesia"
+msgstr "Micronesia"
+
+#: src/settings/flags.php:86
+msgid "Esperanto"
+msgstr "Esperanto"
+
+#: src/settings/flags.php:87
+msgid "Ethiopia"
+msgstr "Ethiopia"
+
+#: src/settings/flags.php:88
+msgid "Finland"
+msgstr "Finland"
+
+#: src/settings/flags.php:89
+msgid "Fiji"
+msgstr "Fiji"
+
+#: src/settings/flags.php:83
+msgid "England"
+msgstr "England"
+
+#: src/settings/flags.php:84
+msgid "Eritrea"
+msgstr "Eritrea"
+
+#: src/settings/flags.php:85
+msgid "Spain"
+msgstr "Spain"
+
+#: src/settings/flags.php:80
+msgid "Estonia"
+msgstr "Estonia"
+
+#: src/settings/flags.php:81
+msgid "Egypt"
+msgstr "Egypt"
+
+#: src/settings/flags.php:82
+msgid "Western Sahara"
+msgstr "Western Sahara"
+
+#: src/settings/flags.php:77
+msgid "Dominican Republic"
+msgstr "Dominican Republic"
+
+#: src/settings/flags.php:78
+msgid "Algeria"
+msgstr "Algeria"
+
+#: src/settings/flags.php:79
+msgid "Ecuador"
+msgstr "Ecuador"
+
+#: src/settings/flags.php:76
+msgid "Dominica"
+msgstr "Dominica"
+
+#: src/settings/flags.php:75
+msgid "Denmark"
+msgstr "Denmark"
+
+#: src/settings/flags.php:73
+msgid "Germany"
+msgstr "Germany"
+
+#: src/settings/flags.php:74
+msgid "Djibouti"
+msgstr "Djibouti"
+
+#: src/settings/flags.php:70
+msgid "Christmas Island"
+msgstr "Christmas Island"
+
+#: src/settings/flags.php:71
+msgid "Cyprus"
+msgstr "Cyprus"
+
+#: src/settings/flags.php:72
+msgid "Czech Republic"
+msgstr "Czech Republic"
+
+#: src/settings/flags.php:68
+msgid "Cuba"
+msgstr "Cuba"
+
+#: src/settings/flags.php:69
+msgid "Cape Verde"
+msgstr "Cape Verde"
+
+#: src/settings/flags.php:65
+msgid "China"
+msgstr "China"
+
+#: src/settings/flags.php:66
+msgid "Colombia"
+msgstr "Colombia"
+
+#: src/settings/flags.php:67
+msgid "Costa Rica"
+msgstr "Costa Rica"
+
+#: src/settings/flags.php:63
+msgid "Chile"
+msgstr "Chile"
+
+#: src/settings/flags.php:64
+msgid "Cameroon"
+msgstr "Cameroon"
+
+#: src/settings/flags.php:61
+msgid "Ivory Coast"
+msgstr "Ivory Coast"
+
+#: src/settings/flags.php:62
+msgid "Cook Islands"
+msgstr "Cook Islands"
+
+#: src/settings/flags.php:58
+msgid "Central African Republic"
+msgstr "Central African Republic"
+
+#: src/settings/flags.php:59
+msgid "Congo"
+msgstr "Congo"
+
+#: src/settings/flags.php:60
+msgid "Switzerland"
+msgstr "Switzerland"
+
+#: src/settings/flags.php:57
+msgid "Democratic Republic of the Congo"
+msgstr "Democratic Republic of the Congo"
+
+#: src/settings/flags.php:54
+msgid "Canada"
+msgstr "Canada"
+
+#: src/settings/flags.php:55
+msgid "Catalonia"
+msgstr "Catalonia"
+
+#: src/settings/flags.php:56
+msgid "Cocos"
+msgstr "Cocos"
+
+#: src/settings/flags.php:52
+msgid "Belarus"
+msgstr "Belarus"
+
+#: src/settings/flags.php:53
+msgid "Belize"
+msgstr "Belize"
+
+#: src/settings/flags.php:49
+msgid "Bahamas"
+msgstr "Bahamas"
+
+#: src/settings/flags.php:50
+msgid "Bhutan"
+msgstr "Bhutan"
+
+#: src/settings/flags.php:51
+msgid "Botswana"
+msgstr "Botswana"
+
+#: src/settings/flags.php:47
+msgid "Bolivia"
+msgstr "Bolivia"
+
+#: src/settings/flags.php:48
+msgid "Brazil"
+msgstr "Brazil"
+
+#: src/settings/flags.php:46
+msgid "Brunei"
+msgstr "Brunei"
+
+#: src/settings/flags.php:45
+msgid "Bermuda"
+msgstr "Bermuda"
+
+#: src/settings/flags.php:43
+msgid "Burundi"
+msgstr "Burundi"
+
+#: src/settings/flags.php:44
+msgid "Benin"
+msgstr "Benin"
+
+#: src/settings/flags.php:40
+msgid "Burkina Faso"
+msgstr "Burkina Faso"
+
+#: src/settings/flags.php:41
+msgid "Bulgaria"
+msgstr "Bulgaria"
+
+#: src/settings/flags.php:42
+msgid "Bahrain"
+msgstr "Bahrain"
+
+#: src/settings/flags.php:38
+msgid "Bangladesh"
+msgstr "Bangladesh"
+
+#: src/settings/flags.php:39
+msgid "Belgium"
+msgstr "Belgium"
+
+#: src/settings/flags.php:37
+msgid "Barbados"
+msgstr "Barbados"
+
+#: src/settings/flags.php:33
+msgid "Åland Islands"
+msgstr "Åland Islands"
+
+#: src/settings/flags.php:34
+msgid "Azerbaijan"
+msgstr "Azerbaijan"
+
+#: src/settings/flags.php:35
+msgid "Bosnia and Herzegovina"
+msgstr "Bosnia and Herzegovina"
+
+#: src/settings/flags.php:36
+msgid "Basque Country"
+msgstr "Basque Country"
+
+#: src/settings/flags.php:32
+msgid "Aruba"
+msgstr "Aruba"
+
+#: src/settings/flags.php:31
+msgid "Australia"
+msgstr "Australia"
+
+#: src/settings/flags.php:29
+msgid "American Samoa"
+msgstr "American Samoa"
+
+#: src/settings/flags.php:30
+msgid "Austria"
+msgstr "Austria"
+
+#: src/settings/flags.php:28
+msgid "Arab league"
+msgstr "Arab league"
+
+#: src/settings/flags.php:25
+msgid "Netherlands Antilles"
+msgstr "Netherlands Antilles"
+
+#: src/settings/flags.php:26
+msgid "Angola"
+msgstr "Angola"
+
+#: src/settings/flags.php:27
+msgid "Argentina"
+msgstr "Argentina"
+
+#: src/settings/flags.php:23
+msgid "Albania"
+msgstr "Albania"
+
+#: src/settings/flags.php:24
+msgid "Armenia"
+msgstr "Armenia"
+
+#: src/settings/flags.php:20
+msgid "Afghanistan"
+msgstr "Afghanistan"
+
+#: src/settings/flags.php:21
+msgid "Antigua and Barbuda"
+msgstr "Antigua and Barbuda"
+
+#: src/settings/flags.php:22
+msgid "Anguilla"
+msgstr "Anguilla"
+
+#: src/settings/flags.php:19
+msgid "United Arab Emirates"
+msgstr "United Arab Emirates"
+
+#: src/settings/flags.php:18
+msgid "Andorra"
+msgstr "Andorra"
+
+#: src/admin/admin-static-pages.php:56
+msgid "Posts Page"
+msgstr "Posts Page"
+
+#. translators: accessibility text
+#: src/admin/view-translations-post.php:67
+#: src/admin/view-translations-term.php:81
+msgid "Translation"
+msgstr "Translation"
+
+#: src/admin/admin-static-pages.php:52
+msgid "Front Page"
+msgstr "Front Page"
+
+#: src/admin/admin-nav-menu.php:90
+msgid "Add to Menu"
+msgstr "Add to Menu"
+
+#. translators: accessibility text, %s is a native language name
+#: src/admin/admin-links.php:229
+msgid "Edit this item in %s"
+msgstr "Edit this item in %s"
+
+#. translators: accessibility text, %s is a native language name
+#: src/admin/admin-links.php:232 src/admin/admin-links.php:236
+msgid "Edit the translation in %s"
+msgstr "Edit the translation in %s"
+
+#. translators: accessibility text, %s is a native language name
+#: src/admin/admin-links.php:143
+msgid "Add a translation in %s"
+msgstr "Add a translation in %s"
+
+#: src/Model/Languages.php:1083 src/modules/wizard/wizard.php:499
+msgid "The flag does not exist"
+msgstr "The flag does not exist"
+
+#: src/settings/settings-module.php:162
+msgid "Activate"
+msgstr "Activate"
+
+#: src/settings/settings-module.php:164
+msgid "Activated"
+msgstr "Activated"
+
+#. Plugin Name of the plugin
+#: polylang.php
+msgid "Polylang"
+msgstr "Polylang"
+
+#. Description of the plugin
+#: polylang.php
+msgid "Adds multilingual capability to WordPress"
+msgstr "Adds multilingual capability to WordPress"
+
+#: src/settings/settings-licenses.php:113 src/settings/settings-module.php:288
+msgid "Settings saved."
+msgstr "Settings saved."
+
+#: src/widget-languages.php:154
+msgid "Title:"
+msgstr "Title:"
+
+#: src/settings/table-languages.php:207
+msgid "Edit"
+msgstr "Edit"
+
+#: src/settings/table-languages.php:214 src/settings/table-string.php:328
+msgid "Delete"
+msgstr "Delete"
+
+#: src/settings/table-string.php:167
+msgid "Name"
+msgstr "Name"
+
+#: src/settings/view-tab-lang.php:172
+msgid "Update"
+msgstr "Update"
+
+#: src/modules/wizard/view-wizard-step-media.php:17
+#: src/modules/wizard/wizard.php:620 src/settings/settings-media.php:31
+msgid "Media"
+msgstr "Media"
+
+#: src/settings/table-languages.php:155
+msgid "Posts"
+msgstr "Posts"
+
+#. translators: Hidden accessibility text.
+#: src/frontend/frontend-filters-search.php:122
+#: src/frontend/frontend-filters-search.php:124
+msgid "Search"
+msgstr "Search"
+
+#: src/settings/settings-licenses.php:43
+msgid "Close"
+msgstr "Close"
+
+#: src/admin/admin-base.php:672 src/admin/view-translations-media.php:14
+#: src/admin/view-translations-post.php:14
+#: src/admin/view-translations-term.php:18
+#: src/admin/view-translations-term.php:25 src/settings/table-string.php:169
+msgid "Translations"
+msgstr "Translations"
+
+#: src/admin/admin-filters-term.php:483
+msgid "None"
+msgstr "None"
+
+#: src/admin/admin-base.php:675 src/admin/admin.php:104
+#: src/settings/settings-module.php:150
+msgid "Settings"
+msgstr "Settings"
+
+#: src/settings/table-languages.php:151
+msgid "Code"
+msgstr "Code"
+
+#: src/modules/sync/settings-sync.php:113
+msgid "Featured image"
+msgstr "Featured image"
+
+#: src/settings/table-string.php:381
+msgid "Filter"
+msgstr "Filter"
+
+#: src/admin/admin-classic-editor.php:136
+#: src/admin/admin-filters-columns.php:215 src/admin/admin-filters-media.php:79
+#: src/admin/admin-filters-term.php:142 src/admin/admin-filters-term.php:214
+#: src/modules/wizard/view-wizard-step-languages.php:62
+msgid "Language"
+msgstr "Language"
+
+#: src/modules/sync/settings-sync.php:103
+msgid "Taxonomies"
+msgstr "Taxonomies"
+
+#: src/settings/table-languages.php:153 src/settings/view-tab-lang.php:144
+msgid "Order"
+msgstr "Order"
+
+#: src/settings/table-string.php:168
+msgid "Group"
+msgstr "Group"
+
+#: src/settings/settings-url.php:83 src/settings/settings-url.php:94
+#: src/settings/settings-url.php:166 src/settings/settings-url.php:181
+msgid "Example:"
+msgstr "Example:"
+
+#: src/admin/admin-filters-columns.php:202
+msgid "&mdash; No Change &mdash;"
+msgstr "&mdash; No Change &mdash;"
+
+#: src/admin/admin-base.php:147 src/admin/admin-base.php:667
+#: src/admin/admin-classic-editor.php:79 src/admin/admin-nav-menu.php:80
+#: src/admin/admin-nav-menu.php:83 src/admin/admin-nav-menu.php:116
+#: src/modules/Blocks/Language_Switcher/Navigation/Block.php:241
+#: src/modules/wizard/view-wizard-step-languages.php:28
+#: src/modules/wizard/wizard.php:510 src/nav-menu.php:72
+#: src/settings/settings.php:123
+msgid "Languages"
+msgstr "Languages"
+
+#: src/settings/settings-cpt.php:100
+msgid "Custom post types"
+msgstr "Custom post types"
+
+#: src/settings/settings-cpt.php:131
+msgid "Custom taxonomies"
+msgstr "Custom taxonomies"
+
+#: src/admin/admin-classic-editor.php:258
+msgid "(no parent)"
+msgstr "(no parent)"
+
+#: src/settings/view-tab-lang.php:96
+msgid "Language code"
+msgstr "Language code"
+
+#: src/settings/table-languages.php:150 src/settings/view-tab-lang.php:85
+msgid "Locale"
+msgstr "Locale"
+
+#: src/admin/admin-filters-term.php:144 src/admin/admin-filters-term.php:216
+msgid "Sets the language"
+msgstr "Sets the language"
+
+#: src/filters-widgets-options.php:68
+msgid "The widget is displayed for:"
+msgstr "The widget is displayed for:"
+
+#: src/filters-widgets-options.php:53
+msgid "All languages"
+msgstr "All languages"
+
+#: src/modules/wizard/wizard.php:494
+msgid "Impossible to add the language."
+msgstr "Impossible to add the language."
+
+#: src/settings/settings.php:184
+msgid "Language added."
+msgstr "Language added."
+
+#: src/settings/settings.php:204
+msgid "Language deleted."
+msgstr "Language deleted."
+
+#: src/settings/settings.php:216
+msgid "Language updated."
+msgstr "Language updated."
+
+#: src/Model/Languages.php:1053 src/modules/wizard/wizard.php:495
+msgid "Enter a valid WordPress locale"
+msgstr "Enter a valid WordPress locale"
+
+#: src/Model/Languages.php:1058 src/modules/wizard/wizard.php:496
+msgid "The language code contains invalid characters"
+msgstr "The language code contains invalid characters"
+
+#: src/Model/Languages.php:1064 src/modules/wizard/wizard.php:497
+msgid "The language code must be unique"
+msgstr "The language code must be unique"
+
+#: src/Model/Languages.php:1071 src/modules/wizard/wizard.php:498
+msgid "The language must have a name"
+msgstr "The language must have a name"
+
+#: src/admin/admin-nav-menu.php:59 src/nav-menu.php:73
+#: src/widget-languages.php:32
+msgid "Language switcher"
+msgstr "Language switcher"
+
+#: src/admin/admin-strings.php:69
+msgid "Widget title"
+msgstr "Widget title"
+
+#: src/admin/admin-strings.php:70
+msgid "Widget text"
+msgstr "Widget text"
+
+#: src/admin/admin-base.php:515
+msgid "Show all languages"
+msgstr "Show all languages"
+
+#: src/admin/admin-base.php:524 src/admin/admin-base.php:556
+msgid "Filters content by language"
+msgstr "Filters content by language"
+
+#: src/settings/settings.php:190
+msgid "The language was created, but the WordPress language file was not downloaded. Please install it manually."
+msgstr "The language was created, but the WordPress language file was not downloaded. Please install it manually."
+
+#: src/settings/settings.php:113
+msgid "About Polylang"
+msgstr "About Polylang"
+
+#: src/settings/settings.php:143
+msgid "Strings translations"
+msgstr "Strings translations"
+
+#: src/settings/table-string.php:446
+msgid "Translations updated."
+msgstr "Translations updated."
+
+#: src/modules/sync/settings-sync.php:104
+msgid "Custom fields"
+msgstr "Custom fields"
+
+#: src/modules/sync/settings-sync.php:105
+msgid "Comment status"
+msgstr "Comment status"
+
+#: src/modules/sync/settings-sync.php:106
+msgid "Ping status"
+msgstr "Ping status"
+
+#: src/modules/sync/settings-sync.php:107
+msgid "Sticky posts"
+msgstr "Sticky posts"
+
+#: src/modules/sync/settings-sync.php:108
+msgid "Published date"
+msgstr "Published date"
+
+#: src/modules/sync/settings-sync.php:109
+msgid "Post format"
+msgstr "Post format"
+
+#: src/modules/sync/settings-sync.php:110
+msgid "Page parent"
+msgstr "Page parent"
+
+#: src/modules/sync/settings-sync.php:111
+msgid "Page template"
+msgstr "Page template"
+
+#: src/modules/sync/settings-sync.php:112
+msgid "Page order"
+msgstr "Page order"
+
+#: src/settings/table-languages.php:213
+msgid "You are about to permanently delete this language. Are you sure?"
+msgstr "You are about to permanently delete this language. Are you sure?"
+
+#: src/settings/table-languages.php:149 src/settings/view-tab-lang.php:74
+msgid "Full name"
+msgstr "Full name"
+
+#: src/settings/table-languages.php:154 src/settings/view-tab-lang.php:124
+msgid "Flag"
+msgstr "Flag"
+
+#: src/settings/table-string.php:166
+msgid "String"
+msgstr "String"
+
+#: src/settings/table-string.php:368
+msgid "View all groups"
+msgstr "View all groups"
+
+#: src/settings/view-tab-lang.php:32
+msgid "Edit language"
+msgstr "Edit language"
+
+#: src/modules/wizard/view-wizard-step-languages.php:50
+#: src/modules/wizard/view-wizard-step-languages.php:54
+#: src/settings/view-tab-lang.php:32 src/settings/view-tab-lang.php:172
+msgid "Add new language"
+msgstr "Add new language"
+
+#: src/modules/Blocks/Language_Switcher/Standard/Block.php:60
+#: src/settings/view-tab-lang.php:53 src/widget-languages.php:88
+msgid "Choose a language"
+msgstr "Choose a language"
+
+#: src/settings/view-tab-lang.php:70
+msgid "You can choose a language in the list or directly edit it below."
+msgstr "You can choose a language in the list or directly edit it below."
+
+#: src/modules/REST/V1/Languages.php:445 src/settings/view-tab-lang.php:81
+msgid "The name is how it is displayed on your site (for example: English)."
+msgstr "The name is how it is displayed on your site (for example: English)."
+
+#: src/settings/view-tab-lang.php:92
+msgid "WordPress Locale for the language (for example: en_US). You will need to install the .mo file for this language."
+msgstr "WordPress Locale for the language (for example: en_CA). You will need to install the .mo file for this language."
+
+#: src/settings/view-tab-lang.php:103
+msgid "Language code - preferably 2-letters ISO 639-1  (for example: en)"
+msgstr "Language code - preferably 2-letters ISO 639-1  (for example: en)"
+
+#: src/settings/view-tab-lang.php:107
+msgid "Text direction"
+msgstr "Text direction"
+
+#: src/settings/view-tab-lang.php:112
+msgid "left to right"
+msgstr "left to right"
+
+#: src/settings/view-tab-lang.php:117
+msgid "right to left"
+msgstr "right to left"
+
+#: src/settings/view-tab-lang.php:120
+msgid "Choose the text direction for the language"
+msgstr "Choose the text direction for the language"
+
+#: src/settings/view-tab-lang.php:151
+msgid "Position of the language in the language switcher"
+msgstr "Position of the language in the language switcher"
+
+#. translators: accessibility text
+#: src/modules/wizard/view-wizard-step-home-page.php:69
+#: src/modules/wizard/view-wizard-step-home-page.php:83
+#: src/modules/wizard/view-wizard-step-home-page.php:114
+#: src/modules/wizard/view-wizard-step-languages.php:71
+#: src/modules/wizard/view-wizard-step-languages.php:86
+#: src/settings/table-languages.php:133 src/settings/table-languages.php:152
+msgid "Default language"
+msgstr "Default language"
+
+#: src/settings/settings-url.php:38
+msgid "URL modifications"
+msgstr "URL modifications"
+
+#: src/Options/Business/Force_Lang.php:44 src/settings/settings-url.php:62
+msgid "The language is set from content"
+msgstr "The language is set from content"
+
+#: src/Options/Business/Force_Lang.php:47 src/settings/settings-url.php:79
+msgid "The language is set from the directory name in pretty permalinks"
+msgstr "The language is set from the directory name in pretty permalinks"
+
+#: src/settings/settings-url.php:79
+msgid "The language is set from the code in the URL"
+msgstr "The language is set from the code in the URL"
+
+#: src/Options/Business/Force_Lang.php:50 src/settings/settings-url.php:90
+msgid "The language is set from the subdomain name in pretty permalinks"
+msgstr "The language is set from the subdomain name in pretty permalinks"
+
+#: src/Options/Business/Force_Lang.php:53 src/settings/settings-url.php:101
+msgid "The language is set from different domains"
+msgstr "The language is set from different domains"
+
+#: src/Options/Business/Hide_Default.php:45 src/settings/settings-url.php:136
+msgid "Hide URL language information for default language"
+msgstr "Hide URL language information for default language"
+
+#: src/settings/settings-browser.php:34
+msgid "Detect browser language"
+msgstr "Detect browser language"
+
+#: src/settings/settings-cpt.php:125
+msgid "Activate languages and translations for custom post types."
+msgstr "Activate languages and translations for custom post types."
+
+#: src/settings/settings-cpt.php:156
+msgid "Activate languages and translations for custom taxonomies."
+msgstr "Activate languages and translations for custom taxonomies."
+
+#: src/modules/sync/settings-sync.php:31
+msgid "Synchronization"
+msgstr "Synchronization"
+
+#: src/modules/sync/settings-sync.php:32
+msgid "The synchronization options allow to maintain exact same values (or translations in the case of taxonomies and page parent) of meta content between the translations of a post or page."
+msgstr "The synchronization options allow to maintain exact same values (or translations in the case of taxonomies and page parent) of meta content between the translations of a post or page."
+
+#: src/settings/view-tab-strings.php:16
+msgid "Search translations"
+msgstr "Search translations"
+
+#: src/settings/view-tab-strings.php:21
+msgid "Clean strings translation database"
+msgstr "Clean strings translation database"
+
+#: src/settings/view-tab-strings.php:23
+msgid "Use this to remove unused strings from database, for example after a plugin has been uninstalled."
+msgstr "Use this to remove unused strings from database, for example after a plugin has been uninstalled."
+
+#: src/integrations/wp-importer/wordpress-importer.php:45
+msgid "Import <strong>posts, pages, comments, custom fields, categories, and tags</strong> from a WordPress export file."
+msgstr "Import <strong>posts, pages, comments, custom fields, categories, and tags</strong> from a WordPress export file."
+
+#: src/switcher.php:47
+msgid "Displays language names"
+msgstr "Displays language names"
+
+#: src/switcher.php:48
+msgid "Displays flags"
+msgstr "Displays flags"
+
+#: src/switcher.php:49
+msgid "Forces link to front page"
+msgstr "Forces link to front page"
+
+#: src/switcher.php:50
+msgid "Hides the current language"
+msgstr "Hides the current language"
+
+#: src/switcher.php:51
+msgid "Hides languages with no translation"
+msgstr "Hides languages with no translation"
+
+#. translators: Calendar caption: 1: Month name, 2: 4-digit year.
+#: src/widget-calendar.php:219
+msgctxt "calendar caption"
+msgid "%1$s %2$s"
+msgstr "%1$s %2$s"
+
+#: src/widget-languages.php:34
+msgid "Displays a language switcher"
+msgstr "Displays a language switcher"
+
+#: src/install/upgrade.php:90
+msgid "Polylang has been deactivated because you upgraded from a too old version."
+msgstr "Polylang has been deactivated because you upgraded from a too old version."
+
+#. translators: %1$s example url when the option is active. %2$s example url
+#. when the option is not active
+#: src/settings/settings-url.php:211
+msgid "Example: %1$s instead of %2$s"
+msgstr "Example: %1$s instead of %2$s"
+
+#: src/default-term.php:137
+msgid "Uncategorized"
+msgstr "Uncategorized"
+
+#: src/settings/settings-url.php:66
+msgid "Posts, pages, categories and tags URLs will not be modified."
+msgstr "Posts, pages, categories and tags URLs will not be modified."
+
+#: src/switcher.php:46
+msgid "Displays as a dropdown"
+msgstr "Displays as a dropdown"
+
+#. translators: %1$s is link start tag, %2$s is link end tag.
+#: src/settings/view-about.php:15
+msgid "Polylang is provided with an extensive %1$sdocumentation%2$s (in English). It includes information on how to set up your multilingual site and use it on a daily basis; FAQs, and documentation for developers to adapt their plugins and themes."
+msgstr "Polylang is provided with an extensive %1$sdocumentation%2$s (in English). It includes information on how to set up your multilingual site and use it on a daily basis; FAQs, and documentation for developers to adapt their plugins and themes."
+
+#: src/Options/Business/Redirect_Lang.php:44 src/settings/settings-url.php:199
+msgid "The front page URL contains the language code instead of the page name or page id"
+msgstr "The front page URL contains the language code instead of the page name or page id"
